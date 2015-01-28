@@ -58,8 +58,7 @@ For this guide I've used:
 ```
 mingw32-make -f makefile.gcc BUILD=release UNICODE=1 USE_OPENGL=1 SHARED=0 CXXFLAGS="-fno-keep-inline-dllexport -std=gnu++11" 
 ```
-- Wait for the build to finish; and if you built it in a Windows 8.1 VM on a late 2010 Macbook like I did, it might be time for a few beers.
-- Onsch wxWIdges is build sbober up and continuw to nhxt step.,
+- Wait for the build to finish then continue to the next step.
     
 # Install CMake:
     
