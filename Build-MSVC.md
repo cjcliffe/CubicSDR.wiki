@@ -2,7 +2,7 @@ Windows 8.1, Visual Studio 64-bit: *1st draft* -- comments and improvements welc
 
 # Install Visual Studio Express 2013
 
-If you don't alreadu have Visual Studio you can install the Microsoft "Visual Studio Express 2013 for Windows Desktop" available from http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx which was used for this guide.
+If you don't already have Visual Studio you can install the Microsoft "Visual Studio Express 2013 for Windows Desktop" available from http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx which was used for this guide.
 
 Make sure you get "Visual Studio Express 2013 for Windows Desktop" specifically as there are several versions on that page.
 
