@@ -1,4 +1,4 @@
-# Debian 8
+# Debian 8, Ubuntu 14
 
 ```
 sudo apt-get install git build-essential librtlsdr-dev automake
