@@ -1,5 +1,7 @@
 # Mac App Build Instructions (using MacPorts):
 
+Note: Currently requires branch osx-app-build https://github.com/cjcliffe/CubicSDR/tree/osx-app-build
+
 ### Build wxWidgets
 
 Substitute your own user paths where appropriate. 
