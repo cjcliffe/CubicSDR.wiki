@@ -36,7 +36,7 @@ ccliffe$ cmake ../ -DwxWidgets_CONFIG_EXECUTABLE=~/Dev/wxWidgets-build/bin/wx-co
 ... generating ...
 -- Build files have been written to: .../CubicSDR/cmake_build
 ccliffe$ cpack
-.. compiling ..
+.. compiling / bundling ..
 ```
 
 CubicSDR.app should now be built as x64/CubicSDR.app as well as a .DMG bundle (and possibly some other default bundles)
