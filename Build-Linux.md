@@ -7,7 +7,7 @@ libfftw3-dev cmake libgl1-mesa-dev libwxgtk3.0-dev libpulse-dev
 git clone https://github.com/jgaeddert/liquid-dsp
 
 cd liquid-dsp
-./bootsrap.sh
+./bootstrap.sh
 ./configure
 make
 sudo make install
