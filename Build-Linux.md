@@ -20,5 +20,6 @@ mkdir build
 cd build
 cmake ../
 make
+cd x64
 ./CubicSDR
 ```
