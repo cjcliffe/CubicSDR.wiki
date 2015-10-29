@@ -27,6 +27,8 @@ cd build
 cmake ..
 make
 sudo make install
+sudo ldconfig #only needed on linux systems
+SoapySDRUtil --probe
 ```
 
 - Always ensure to update and build SoapySDR before building dependent projects.
