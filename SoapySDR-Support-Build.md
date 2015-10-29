@@ -10,7 +10,7 @@ git clone https://github.com/pothosware/SoapySDR.git
 cd SoapySDR
 mkdir build
 cd build
-cmake ..
+cmake .. -DCMAKE_BUILD_TYPE=Release
 make
 sudo make install
 sudo ldconfig #only needed on linux systems
@@ -24,7 +24,7 @@ git clone https://github.com/pothosware/SoapyRTLSDR.git
 cd SoapyRTLSDR
 mkdir build
 cd build
-cmake ..
+cmake .. -DCMAKE_BUILD_TYPE=Release
 make
 sudo make install
 sudo ldconfig #only needed on linux systems
