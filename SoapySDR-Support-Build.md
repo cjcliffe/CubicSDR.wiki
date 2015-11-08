@@ -48,7 +48,7 @@ SoapySDRUtil --probe
 
 - Always ensure to update and build SoapySDR before building dependent projects.
 
-Building soapysdr-support branch of CubicSDR for OSX/Linux:
+Building soapysdr-support branch of CubicSDR for Linux:
 ---
 
 ```
