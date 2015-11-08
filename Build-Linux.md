@@ -4,7 +4,7 @@
 sudo apt-get install git build-essential librtlsdr-dev automake
 libfftw3-dev cmake libgl1-mesa-dev libwxgtk3.0-dev libpulse-dev
 
-If you do not meed the requirements for libgl1-mesa-dev 
+If you do not meet the requirements for libgl1-mesa-dev 
 because of one of the following packages:
 libcheese7, libclutter. 
 run the following command:
