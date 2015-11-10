@@ -22,7 +22,7 @@ ccliffe$ make && make install
 ### Install dependencies
 
 ```
-ccliffe$ sudo port install rtl-sdr fftw-3-single liquid-dsp
+ccliffe$ sudo port install fftw-3-single liquid-dsp
 .. installing ..
 ```
 
