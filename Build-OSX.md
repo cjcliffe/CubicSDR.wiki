@@ -1,4 +1,4 @@
-# Mac App Build Instructions (using MacPorts):
+# OSX Build Instructions - (/w MacPorts):
 
 ### Build wxWidgets
 
@@ -25,6 +25,21 @@ ccliffe$ make && make install
 ccliffe$ sudo port install fftw-3-single liquid-dsp
 .. installing ..
 ```
+
+### Build SoapySDR
+```
+sudo apt-get install git build-essential automake cmake
+git clone https://github.com/pothosware/SoapySDR.git
+cd SoapySDR
+mkdir build
+cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
+make
+sudo make install
+sudo ldconfig #only needed on linux systems
+SoapySDRUtil --info
+```
+
 
 ### Build CubicSDR
 ```
