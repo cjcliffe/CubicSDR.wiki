@@ -18,14 +18,6 @@ ccliffe$ make && make install
 ... building, installing ...
 ```
 
-
-### Install dependencies
-
-```
-ccliffe$ sudo port install fftw-3-single liquid-dsp
-.. installing ..
-```
-
 ### Build SoapySDR
 ```
 sudo apt-get install git build-essential automake cmake
@@ -40,6 +32,11 @@ sudo ldconfig #only needed on linux systems
 SoapySDRUtil --info
 ```
 
+### Install dependencies
+```
+ccliffe$ sudo port install fftw-3-single liquid-dsp
+.. installing ..
+```
 
 ### Build CubicSDR
 ```
