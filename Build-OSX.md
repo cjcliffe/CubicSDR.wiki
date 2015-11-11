@@ -82,4 +82,4 @@ sudo make install
 SoapySDRUtil --probe
 ```
 
-- Always ensure to update and build SoapySDR before building dependent projects.
+- Always ensure to update, build and install SoapySDR before building dependent projects.
