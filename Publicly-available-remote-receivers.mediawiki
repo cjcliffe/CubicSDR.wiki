@@ -4,17 +4,21 @@ This is a list of publicly available remote SoapyRemote receivers for testing th
 ! Receiver
 ! Antenna
 ! Location
+| Notes
 |-
 |
 |
 |
 |
-|-
-|
-|
-|
 |
 |-
+|
+|
+|
+|
+|
+|-
+|
 |
 |
 |
