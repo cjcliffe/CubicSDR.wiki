@@ -6,6 +6,11 @@ Basic build support:
 sudo apt-get install git build-essential automake cmake
 ```
 
+Base Dependencies: (debian)
+```
+sudo apt-get install libfftw3-dev libwxgtk3.0-dev libwxgtk3.0-dbg
+```
+
 Build and install SoapySDR
 ```
 git clone https://github.com/pothosware/SoapySDR.git
