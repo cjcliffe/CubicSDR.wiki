@@ -8,7 +8,7 @@ $ sudo apt-get install git build-essential automake cmake
 
 Base Dependencies: (debian)
 ```bash
-$ sudo apt-get install libfftw3-dev libwxgtk3.0-dev
+$ sudo apt-get install libfftw3-dev libwxgtk3.0-dev libpulse-dev
 ```
 
 Build and install SoapySDR
