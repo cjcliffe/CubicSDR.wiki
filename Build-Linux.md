@@ -41,7 +41,7 @@ $ git clone https://github.com/cjcliffe/CubicSDR.git
 CubicSDR$ cd CubicSDR
 CubicSDR$ mkdir build
 CubicSDR$ cd build
-build$ cmake ../
+build$ cmake ../ -DCMAKE_BUILD_TYPE=Release
 build$ make
 # Note if you're on 32-bit linux it will be in x86/
 build$ cd x64/
