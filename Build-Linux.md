@@ -1,7 +1,7 @@
 ##Building CubicSDR for Linux:
 ---
 
-###Basic build support:
+###Basic build support: (debian)
 ```bash
 $ sudo apt-get install git build-essential automake cmake
 ```
@@ -9,6 +9,11 @@ $ sudo apt-get install git build-essential automake cmake
 ###Base Dependencies: (debian)
 ```bash
 $ sudo apt-get install libfftw3-dev libwxgtk3.0-dev libpulse-dev
+```
+
+If you didn't install your own OpenGL driver/headers (via Nvidia, AMD binaries or other) this will bring in the appropriate libs and headers:
+```
+$ sudo apt-get install freeglut3 freeglut3-dev
 ```
 
 ###Build and install SoapySDR
