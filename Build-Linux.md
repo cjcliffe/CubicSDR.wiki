@@ -16,6 +16,30 @@ If you didn't install your own OpenGL driver/headers (via Nvidia, AMD binaries o
 $ sudo apt-get install freeglut3 freeglut3-dev
 ```
 
+###Build and install SoapySDR
+```bash
+$ git clone https://github.com/pothosware/SoapySDR.git
+$ cd SoapySDR
+SoapySDR$ mkdir build
+build$ cd build
+build$ cmake .. -DCMAKE_BUILD_TYPE=Release
+build$ make
+build$ sudo make install
+build$ sudo ldconfig
+build$ SoapySDRUtil --info #test SoapySDR install
+```
+
+###Build and install liquid-dsp
+```bash
+$ git clone https://github.com/jgaeddert/liquid-dsp
+liquid-dsp$ cd liquid-dsp
+liquid-dsp$ ./bootstrap.sh
+liquid-dsp$ ./configure
+liquid-dsp$ make
+liquid-dsp$ sudo make install
+liquid-dsp$ sudo ldconfig
+```
+
 ###wxWidgets Alternate method:
 
 First try building CubicSDR without this part; if you're lucky your distribution will have the right stuff and this time consuming step won't be necessary; but in the case where wxWidgets just won't play along this is an option.
@@ -47,30 +71,6 @@ With that built, you can alter the upcoming instructions for CubicSDR cmake setu
 ...
  build$ cmake ../ -DCMAKE_BUILD_TYPE=Release -DwxWidgets_CONFIG_EXECUTABLE=~/Develop/wxWidgets-staticlib/bin/wx-config
 ...
-```
-
-###Build and install SoapySDR
-```bash
-$ git clone https://github.com/pothosware/SoapySDR.git
-$ cd SoapySDR
-SoapySDR$ mkdir build
-build$ cd build
-build$ cmake .. -DCMAKE_BUILD_TYPE=Release
-build$ make
-build$ sudo make install
-build$ sudo ldconfig
-build$ SoapySDRUtil --info #test SoapySDR install
-```
-
-###Build and install liquid-dsp
-```bash
-$ git clone https://github.com/jgaeddert/liquid-dsp
-liquid-dsp$ cd liquid-dsp
-liquid-dsp$ ./bootstrap.sh
-liquid-dsp$ ./configure
-liquid-dsp$ make
-liquid-dsp$ sudo make install
-liquid-dsp$ sudo ldconfig
 ```
 
 ###Build CubicSDR
