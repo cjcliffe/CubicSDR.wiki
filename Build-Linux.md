@@ -54,9 +54,9 @@ $ wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.2/wxWidgets
 $ tar -xvjf wxWidgets-3.0.2.tar.bz2  
 [ unpacking.. ]
 $ cd wxWidgets-3.0.2/
-wxWidgets-3.0.2$ mkdir ~/Develop/wxWidgets-staticlib
+wxWidgets-3.0.2$ mkdir -p ~/Develop/wxWidgets-staticlib
 wxWidgets-3.0.2$ ./autogen.sh 
-wxWidgets-3.0.2$ ./configure --with-opengl --disable-shared --enable-monolithic --with-libjpeg --with-libtiff --with-libpng --with-zlib --disable-sdltest --enable-unicode --enable-display --enable-propgrid --disable-webkit --disable-webview --disable-webviewwebkit --prefix=~/Develop/wxWidgets-staticlib CXXFLAGS="-std=c++0x" --with-libiconv=/usr
+wxWidgets-3.0.2$ ./configure --with-opengl --disable-shared --enable-monolithic --with-libjpeg --with-libtiff --with-libpng --with-zlib --disable-sdltest --enable-unicode --enable-display --enable-propgrid --disable-webkit --disable-webview --disable-webviewwebkit --prefix=/home/ccliffe/Develop/wxWidgets-staticlib CXXFLAGS="-std=c++0x" --with-libiconv=/usr
 
 [ configuring.. ]
 
