@@ -102,7 +102,7 @@ C:\MSVCDEV> cmake --build SoapyRTLSDR_win64 --config Release --target install
 ## SoapySDRPlay
 
 * Clone or download ZIP from https://github.com/pothosware/SoapySDRPlay to C:\MSVCDev\SoapySDRPlay
-* Download "Windows API & Hardware Driver Installer" from http://sdrplay.com/windows.html (serial check required) and install it with defaults.
+* Download "Windows API & Hardware Driver Installer" from http://sdrplay.com/windows.html and install it with defaults.
 * Copy C:\Program Files\MiricsSDR\API\x64\mir_sdr_api.dll to C:\Program Files\SoapySDR\bin
 
 
