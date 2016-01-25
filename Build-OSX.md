@@ -38,12 +38,12 @@ SoapySDRUtil --info
 
 You can use MacPorts or Brew for this part.
 
-#### MacPorts:
+##### MacPorts:
 ```
 ccliffe$ sudo port install fftw-3-single liquid-dsp
 .. installing ..
 ```
-### Homebrew:
+##### Homebrew:
 ```
 ccliffe$ brew install fftw automake
 .. installing ..
