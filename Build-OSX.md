@@ -40,12 +40,12 @@ You can use MacPorts or Brew for this part.
 
 ##### MacPorts:
 ```
-ccliffe$ sudo port install fftw-3-single liquid-dsp
+ccliffe$ sudo port install fftw-3-single liquid-dsp cmake
 .. installing ..
 ```
 ##### Homebrew:
 ```
-ccliffe$ brew install fftw automake
+ccliffe$ brew install fftw automake cmake
 .. installing ..
 ccliffe$ git clone https://github.com/jgaeddert/liquid-dsp.git
 ccliffe$ cd liquid-dsp
