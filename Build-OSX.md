@@ -42,7 +42,7 @@ Dev$ tar -xvjpf wxWidgets-3.0.2.tar.bz2
 Dev$ cd wxWidgets-3.0.2
 wxWidgets-3.0.2$ ./configure --with-opengl --disable-shared --enable-monolithic --with-libjpeg --with-libtiff --with-libpng --with-zlib --with-mac --disable-sdltest --enable-unicode --enable-display --enable-propgrid --disable-webkit --disable-webview --disable-webviewwebkit --with-macosx-version-min=10.9 --prefix=/Users/<YOUR_USERNAME>/Dev/wxWidgets-build CXXFLAGS="-std=c++0x" --with-libiconv=/usr
 ... configuring ...
-wxWidgets-3.0.2$ make && make install
+wxWidgets-3.0.2$ make -j4 && make install
 ... building, installing ...
 ```
 
