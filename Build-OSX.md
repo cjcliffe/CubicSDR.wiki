@@ -22,7 +22,7 @@ ccliffe$ cd liquid-dsp
 liquid-dsp$ ./bootstrap.sh
 liquid-dsp$ ./configure
 .. configuring ..
-liquid-dsp$ make
+liquid-dsp$ make -j4
 .. building ..
 liquid-dsp$ sudo make install
 .. installing ..
