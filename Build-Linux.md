@@ -34,7 +34,7 @@ build$ SoapySDRUtil --info #test SoapySDR install
 $ git clone https://github.com/jgaeddert/liquid-dsp
 liquid-dsp$ cd liquid-dsp
 liquid-dsp$ ./bootstrap.sh
-liquid-dsp$ ./configure
+liquid-dsp$ ./configure --enable-fftoverride 
 liquid-dsp$ make
 liquid-dsp$ sudo make install
 liquid-dsp$ sudo ldconfig
