@@ -60,6 +60,8 @@ build$ SoapySDRUtil --info
 ```
 
 ### Build CubicSDR
+_Note: add ``` -DUSE_HAMLIB=1 ``` to cmake command line to include hamlib support._
+
 ```
 ccliffe$ git clone https://github.com/cjcliffe/CubicSDR.git
 .. cloning ..
