@@ -8,7 +8,7 @@ $ sudo apt-get install git build-essential automake cmake
 
 ###Base Dependencies: (debian)
 ```bash
-$ sudo apt-get install libfftw3-dev libpulse-dev libgtk-3-dev
+$ sudo apt-get install libpulse-dev libgtk-3-dev
 ```
 
 If you didn't install your own OpenGL driver/headers (via Nvidia, AMD binaries or other) this will bring in the appropriate libs and headers:
