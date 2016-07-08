@@ -13,15 +13,14 @@ Active Feature Goals and Status:
       - [x] SoapyRTLSDR for RTL-SDR (Maintained by C.J.)
       - [x] SoapyHackRF for HackRF
       - [x] SoapyBladeRF for BladeRF
-      - [ ] SoapyUHD for Ettus USRP (untested)
+      - [x] SoapyUHD for Ettus USRP
       - [x] SoapyRemote, use any SoapySDR Device via network (works on Pi)
-      - [ ] SoapyAirSpy (WIP by C.J.)
-      - [ ] SoapyAudio (WIP by C.J.)
+      - [x] SoapyAirSpy (Maintained by C.J.)
+      - [x] SoapyAudio (Maintained by C.J.)
       - [x] SoapyOsmo for GrOsmoSDR devices
         - [ ] OsmoSDR
         - [ ] MiriSDR
-        - [ ] RFSpace
-        - [x] AirSpy
+        - [x] RFSpace
   - Basic Features
     - [x] Device Selection
     - [x] Bandwidth
