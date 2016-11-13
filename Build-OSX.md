@@ -68,7 +68,7 @@ ccliffe$ git clone https://github.com/cjcliffe/CubicSDR.git
 ccliffe$ cd CubicSDR
 ccliffe$ mkdir build
 ccliffe$ cd build
-build$ cmake ../ -DwxWidgets_CONFIG_EXECUTABLE=/Users/(YOUR_USERNAME)/wxWidgets/wxWidgets-staticlib/bin/wx-config -DCMAKE_BUILD_TYPE=Release -DBUNDLE_APP=1 -DCPACK_BINARY_DRAGNDROP=1
+build$ cmake ../ -DwxWidgets_CONFIG_EXECUTABLE=/Users/(YOUR_USERNAME)/Dev/wxWidgets-3.1.0/wxWidgets-staticlib/bin/wx-config -DCMAKE_BUILD_TYPE=Release -DBUNDLE_APP=1 -DCPACK_BINARY_DRAGNDROP=1
 ... generating ...
 -- Build files have been written to: .../CubicSDR/build
 build$ cpack
