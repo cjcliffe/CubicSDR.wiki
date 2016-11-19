@@ -36,6 +36,7 @@ Substitute your own user paths where appropriate.
 ccliffe$ mkdir ~/Dev
 ccliffe$ cd ~/Dev
 Dev$ mkdir wxWidgets-build
+Dev$ cd wxWidgets-build
 Dev$ wget -O wxWidgets-3.1.0.tar.bz2 wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.0/wxWidgets-3.1.0.tar.bz2
 Dev$ tar -xvjpf wxWidgets-3.1.0.tar.bz2
 ... unpacking ...
