@@ -20,7 +20,7 @@ ccliffe$ brew install automake cmake
 ccliffe$ git clone https://github.com/jgaeddert/liquid-dsp.git
 ccliffe$ cd liquid-dsp
 liquid-dsp$ ./bootstrap.sh
-liquid-dsp$ ./configure --enable-fftoverride 
+liquid-dsp$ ./configure --enable-fftoverride CFLAGS="-O3"
 .. configuring ..
 liquid-dsp$ make -j4
 .. building ..
