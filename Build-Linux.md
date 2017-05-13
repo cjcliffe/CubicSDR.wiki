@@ -108,7 +108,7 @@ build$ SoapySDRUtil --probe
 
 ### SoapySDRPlay (similar to other Soapy modules):
 
-** Note: requires API from http://sdrplay.com/linux.html to be installed first.  
+** Note: requires API from http://www.sdrplay.com/linuxdl.php to be installed first.  
 ** Also note that the SoapySDRPlay installer will at present time install an earlier SoapySDR binary -- please re-run 'sudo make install' for your SoapySDR build folder to update to the build version after installing.
 ```bash
 $ git clone https://github.com/pothosware/SoapySDRPlay.git
