@@ -31,7 +31,7 @@ Active Feature Goals and Status:
     - [x] Waterfall speed
     - [x] Spectrum average speed
     - [x] Gain Controls
-    - [ ] Bookmarks
+    - [x] Bookmarks
     - [ ] History
     - [ ] Default preferences
       - [ ] Audio defaults
