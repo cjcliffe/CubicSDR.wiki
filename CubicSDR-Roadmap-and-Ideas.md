@@ -60,6 +60,7 @@ Active Feature Goals and Status:
       - [x] USB
       - [x] DSB
       - [x] I/Q
+      - [ ] CW
     - [x] Controls
       - [x] Display Frequency and allow manual adjustments
       - [x] Allow selection of demodulation type
