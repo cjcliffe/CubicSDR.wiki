@@ -126,6 +126,9 @@ Active Feature Goals and Status:
     - [x] Resolve constant refresh on visuals that don't change often
     - [ ] Resolve all driver/platform vertical sync issues
     - [x] Group and divide IQ data distribution workload instead of 100% distribution per instance
+  - Test Equipment Mode
+    - [ ] Wideband sweeps (e.g. sweep 20MHz by iteratively sweeping 2MHz)
+    - [ ] Store calibration data to allow accurate RF power measurement
 
 
 Advanced Goals and ideas:
