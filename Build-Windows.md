@@ -95,7 +95,7 @@ Configure variables to indicate CubicSDR that modules files will be searched in 
 # Using existing Modules
 
 The simplest way to make CubicSDR ready tu run at that point is to 'reuse' the modules and libraries from an existing Installer:
-* Download the CubicSDR Win64 installer from [official release page.](https://github.com/cjcliffe/CubicSDR/releases)
+* Download the CubicSDR win64 installer from [official release page.](https://github.com/cjcliffe/CubicSDR/releases)
 * Run the installer and set `C:\MSVCDev\CubicSDR_win64\x64` as the installation directory.
 
 Then re-compile CubicSDR as described in the previous section:
