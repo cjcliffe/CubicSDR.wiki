@@ -124,7 +124,6 @@ build$ SoapySDRUtil --probe
 
 ### SoapyLMS7 (similar to other Soapy modules):
 
-** Note: requires API from https://github.com/myriadrf/LMS7002M-driver to be installed first.
 ```bash  
 $ git clone https://github.com/myriadrf/LimeSuite.git
 $ cd LimeSuite
