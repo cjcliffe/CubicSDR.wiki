@@ -166,9 +166,6 @@ From the prompt:
 
 ```
 C:\> cd C:\MSVCDev\
-C:\MSVCDEV> cmake --build librtlsdr_win64 --config Release --target clean
-... Bunch of messages ...
-    0 Error(s)
 C:\MSVCDEV> cmake --build librtlsdr_win64 --config Release
 ... Bunch of building ...
     0 Error(s)
