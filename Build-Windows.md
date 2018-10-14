@@ -56,6 +56,9 @@ From the prompt:
 
 ```
 C:\> cd C:\MSVCDev\
+C:\MSVCDEV> cmake --build SoapySDR_win64 --config Release --target clean
+... Bunch of messages ...
+    0 Error(s)
 C:\MSVCDEV> cmake --build SoapySDR_win64 --config Release --target install
 ... Bunch of building ...
     0 Error(s)
@@ -163,6 +166,9 @@ From the prompt:
 
 ```
 C:\> cd C:\MSVCDev\
+C:\MSVCDEV> cmake --build librtlsdr_win64 --config Release --target clean
+... Bunch of messages ...
+    0 Error(s)
 C:\MSVCDEV> cmake --build librtlsdr_win64 --config Release
 ... Bunch of building ...
     0 Error(s)
@@ -188,6 +194,9 @@ From the prompt:
 
 ```
 C:\> cd C:\MSVCDev\
+C:\MSVCDEV> cmake --build SoapyRTLSDR_win64 --config Release --target clean
+... Bunch of messages ...
+    0 Error(s)
 C:\MSVCDEV> cmake --build SoapyRTLSDR_win64 --config Release --target install
 ... Bunch of building ...
     0 Error(s)
@@ -212,6 +221,9 @@ From the prompt:
 
 ```
 C:\> cd C:\MSVCDev\
+C:\MSVCDEV> cmake --build SoapySDRPlay_win64 --config Release --target clean
+... Bunch of messages ...
+    0 Error(s)
 C:\MSVCDEV> cmake --build SoapySDRPlay_win64 --config Release --target install
 ... Bunch of building ...
     0 Error(s)
