@@ -127,11 +127,13 @@ build$ SoapySDRUtil --info
 ```bash  
 $ git clone https://github.com/myriadrf/LimeSuite.git
 $ cd LimeSuite
+LimeSuite$ sudo cp udev-rules/64-limesuite.rules /etc/udev/rules.d/
 LimeSuite$ mkdir builddir #build directory already exists
 LimeSuite$ cd builddir 
 builddir$ cmake .. -DENABLE_EXAMPLES=off -DENABLE_GUI=off -DCMAKE_BUILD_TYPE=Release
 builddir$ make 
 builddir$ RESULT=`SoapySDRUtil --sparse --info | grep "Search path:"`; MODULEPATH=${RESULT:12}; sudo cp SoapyLMS7/libLMS7Support.so $MODULEPATH
+builddir$ 
 builddir$ sudo ldconfig
 builddir$ SoapySDRUtil --info
 ```
