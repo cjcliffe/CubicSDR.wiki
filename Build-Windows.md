@@ -35,7 +35,7 @@ Download CMake from:
 
 For this guide I've used:
 
-* https://cmake.org/files/v3.11/cmake-3.14.2-win64-x64.msi
+* https://cmake.org/files/v3.14/cmake-3.14.2-win64-x64.msi
 
 As recommended, uninstall the older CMake version first if present, then just install CMake with default or preferred options.
 
