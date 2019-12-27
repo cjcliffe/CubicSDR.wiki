@@ -45,18 +45,18 @@ liquid-dsp$ sudo ldconfig
 _Note: replace '~/Develop/wxWidgets-staticlib' with your own path if you prefer, remember it to be used later when building CubicSDR._
 
 ```bash
-$ wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.2/wxWidgets-3.1.2.tar.bz2
+$ wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.3/wxWidgets-3.1.3.tar.bz2
 [ downloading.. ]
-$ tar -xvjf wxWidgets-3.1.2.tar.bz2  
+$ tar -xvjf wxWidgets-3.1.3.tar.bz2  
 [ unpacking.. ]
-$ cd wxWidgets-3.1.2/
-wxWidgets-3.1.2$ mkdir -p ~/Develop/wxWidgets-staticlib
-wxWidgets-3.1.2$ ./autogen.sh 
-wxWidgets-3.1.2$ ./configure --with-opengl --disable-shared --enable-monolithic --with-libjpeg --with-libtiff --with-libpng --with-zlib --disable-sdltest --enable-unicode --enable-display --enable-propgrid --disable-webkit --disable-webview --disable-webviewwebkit --prefix=`echo ~/Develop/wxWidgets-staticlib` CXXFLAGS="-std=c++0x"
+$ cd wxWidgets-3.1.3/
+wxWidgets-3.1.3$ mkdir -p ~/Develop/wxWidgets-staticlib
+wxWidgets-3.1.3$ ./autogen.sh 
+wxWidgets-3.1.3$ ./configure --with-opengl --disable-shared --enable-monolithic --with-libjpeg --with-libtiff --with-libpng --with-zlib --disable-sdltest --enable-unicode --enable-display --enable-propgrid --disable-webkit --disable-webview --disable-webviewwebkit --prefix=`echo ~/Develop/wxWidgets-staticlib` CXXFLAGS="-std=c++0x"
 
 [ configuring.. ]
 
-wxWidgets-3.1.2$ make -j4 && make install
+wxWidgets-3.1.3$ make -j4 && make install
 
 [ building and installed to ~/Develop/wxWidgets-staticlib in this example ]
 ```
