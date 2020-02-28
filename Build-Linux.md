@@ -16,6 +16,11 @@ $ sudo apt-get install libpulse-dev libgtk-3-dev
 $ sudo apt-get install freeglut3 freeglut3-dev
 ```
 
+### OpenGL Dependencies (Fedora):
+```
+$ sudo dnf install freeglut-devel
+```
+
 ### Build and install SoapySDR
 ```bash
 $ git clone https://github.com/pothosware/SoapySDR.git
