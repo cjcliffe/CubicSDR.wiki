@@ -11,6 +11,11 @@ $ sudo apt-get install git build-essential automake cmake
 $ sudo apt-get install libpulse-dev libgtk-3-dev
 ```
 
+### Base Dependencies: (Fedora)
+```bash
+$ sudo dnf install pulseaudio-libs-devel gtk3-devel
+```
+
 ### OpenGL Dependencies (debian):
 ```
 $ sudo apt-get install freeglut3 freeglut3-dev
