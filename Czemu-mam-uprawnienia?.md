@@ -1,1 +1,0 @@
-Bardzo ciekawe?
