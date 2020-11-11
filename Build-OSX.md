@@ -37,13 +37,13 @@ $ mkdir ~/Dev
 $ cd ~/Dev
 Dev$ mkdir wxWidgets-build
 Dev$ cd wxWidgets-build
-Dev$ wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.3/wxWidgets-3.1.3.tar.bz2
-Dev$ tar -xvjpf wxWidgets-3.1.3.tar.bz2
+Dev$ wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.4/wxWidgets-3.1.4.tar.bz2
+Dev$ tar -xvjpf wxWidgets-3.1.4.tar.bz2
 ... unpacking ...
-Dev$ cd wxWidgets-3.1.3
-wxWidgets-3.1.3$ ./configure --with-opengl --disable-shared --enable-monolithic --with-libjpeg --with-libtiff --with-libpng --with-zlib --with-mac --disable-sdltest --enable-unicode --enable-display --enable-propgrid --disable-webkit --disable-webview --disable-webviewwebkit --with-macosx-version-min=10.9 --prefix=/Users/(YOUR_USERNAME)/Dev/wxWidgets-staticlib CXXFLAGS="-std=c++0x" --with-libiconv=/usr
+Dev$ cd wxWidgets-3.1.4
+wxWidgets-3.1.4$ ./configure --with-opengl --disable-shared --enable-monolithic --with-libjpeg --with-libtiff --with-libpng --with-zlib --with-mac --disable-sdltest --enable-unicode --enable-display --enable-propgrid --disable-webkit --disable-webview --disable-webviewwebkit --prefix=/Users/(YOUR_USERNAME)/Dev/wxWidgets-staticlib CXXFLAGS="-std=c++0x" --with-libiconv=/usr
 ... configuring ...
-wxWidgets-3.1.3$ make -j4 && make install
+wxWidgets-3.1.4$ make -j4 && make install
 ... building, installing ...
 ```
 
