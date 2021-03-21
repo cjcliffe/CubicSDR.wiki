@@ -213,6 +213,7 @@ Copy the generated module file `rtlsdrSupport.dll` in the `C:\MSVCDev\CubicSDR_w
 * Click "Configure" again
 * Set LIBSDRPLAY_INCLUDE_DIRS to `C:\Program Files\SDRplay\API\inc`
 * Set LIBSDRPLAY_LIBRARIES to `C:\Program Files\SDRplay\API\x64\sdrplay_api.lib`
+* Set RF_GAIN_IN_MENU to 1 (checked)
 * Click "Configure" again and then click "Generate"
 
 Open "Developer Command Prompt for VS 2019" by right-clicking and "Run as Administrator".
