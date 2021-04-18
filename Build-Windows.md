@@ -33,9 +33,9 @@ Download CMake from:
 
 * http://www.cmake.org/download/
 
-For this guide I've used:
+For this guide I've used v3.20.1 found here:
 
-* https://github.com/Kitware/CMake/releases/download/v3.20.1/cmake-3.20.1-win64-x64.msi
+* https://github.com/Kitware/CMake/releases/
 
 # Install SoapySDR
 
