@@ -1,4 +1,4 @@
-# OSX Build Instructions - (/w MacPorts):
+# OSX Build Instructions (Homebrew / MacPorts):
 
 ## Prerequisites
 
