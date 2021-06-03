@@ -4,7 +4,7 @@
 
 You need to have XCode and macports / homebrew installed.
 
-### Install liquid-dsp
+## Build / Install liquid-dsp
 
 You can use MacPorts or Brew for this part.
 
