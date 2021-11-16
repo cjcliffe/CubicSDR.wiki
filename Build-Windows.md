@@ -187,7 +187,7 @@ Copy the file `rtlsdr.dll` in the `C:\MSVCDev\CubicSDR_win64\x64` directory wher
 * Set RTLSDR_LIBRARY to `C:/MSVCDev/librtlsdr_win64/src/Release/rtlsdr.lib`
 * Click "Configure" again and then click "Generate"
 
-Open "Developer Command Prompt for VS 2022" by right-clicking and "Run as Administrator".
+Open "x64 Native Tools Command Prompt for VS 2022" by right-clicking and "Run as Administrator".
 
 From the prompt:
 
