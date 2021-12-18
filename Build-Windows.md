@@ -29,7 +29,7 @@ This configuration effectively builds wxWidgets as a static library, later linke
 
 # Install CMake
 
-This guide use the CMake GUI. Take care on **uncheck** the `Grouped` option !
+This guide use the CMake GUI. Take care of **uncheck** the `Grouped` option first !
     
 Download CMake from:
 
