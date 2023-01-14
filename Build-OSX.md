@@ -37,13 +37,13 @@ $ mkdir ~/Dev
 $ cd ~/Dev
 Dev$ mkdir wxWidgets-build
 Dev$ cd wxWidgets-build
-Dev$ wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.5/wxWidgets-3.1.5.tar.bz2
-Dev$ tar -xvjpf wxWidgets-3.1.5.tar.bz2
+Dev$ wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.2.1/wxWidgets-3.2.1.tar.bz2
+Dev$ tar -xvjpf wxWidgets-3.2.1.tar.bz2
 ... unpacking ...
-Dev$ cd wxWidgets-3.1.5
-wxWidgets-3.1.5$ ./configure --prefix=/Users/(YOUR_USERNAME)/Dev/wxWidgets-staticlib --with-opengl --disable-glcanvasegl --disable-shared --enable-monolithic --with-libjpeg --with-libtiff --with-libpng --with-zlib --with-mac --disable-sdltest --enable-unicode --enable-display --enable-propgrid --disable-webview --disable-webviewwebkit CXXFLAGS="-std=c++0x" --with-libiconv=/usr
+Dev$ cd wxWidgets-3.2.1
+wxWidgets-3.2.1$ ./configure --prefix=/Users/(YOUR_USERNAME)/Dev/wxWidgets-staticlib --with-opengl --disable-glcanvasegl --disable-shared --enable-monolithic --with-libjpeg --with-libtiff --with-libpng --with-zlib --with-mac --disable-sdltest --enable-unicode --enable-display --enable-propgrid --disable-webview --disable-webviewwebkit CXXFLAGS="-std=c++0x" --with-libiconv=/usr
 ... configuring ...
-wxWidgets-3.1.5$ make -j4 && make install
+wxWidgets-3.2.1$ make -j4 && make install
 ... building, installing ...
 ```
 
