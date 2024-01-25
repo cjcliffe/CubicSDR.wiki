@@ -155,7 +155,7 @@ Copy the file `libusb-1.0.dll` in the `C:\MSVCDev\CubicSDR_win64\x64` directory 
 
 ### librtlsdr
 
-* Clone or download https://github.com/librtlsdr/librtlsdr to `C:\MSVCDev\librtlsdr` 
+* Clone or download https://github.com/rtlsdrblog/rtl-sdr-blog-minimal to `C:\MSVCDev\librtlsdr` 
 * Launch CMake, set source path to `C:/MSVCDev/librtlsdr/`
 * Set destination to `C:/MSVCDev/librtlsdr_win64/`
 * Click Configure.
